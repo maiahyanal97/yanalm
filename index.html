@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Christmas Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div class="top-title">
+        <span>✦ A MAGICAL CHRISTMAS ✦</span>
+        <h1>Christmas Wonderland</h1>
+        <p>Make a little magic happen</p>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div class="controls">
+        <button id="magicBtn">✨ Magic Explosion</button>
+        <button id="snowBtn">❄ Snow: ON</button>
+        <button id="colorBtn">🎨 Change Colors</button>
+        <button id="rotateBtn">⟳ Auto Rotate: ON</button>
+
+        <div class="snow-control">
+            <label for="snowAmount">Snow intensity</label>
+            <input
+                id="snowAmount"
+                type="range"
+                min="0"
+                max="100"
+                value="65"
+            >
+        </div>
+    </div>
+
+    <div class="bottom-title">
+        <h2>Merry Christmas</h2>
+        <p>May your world sparkle with magic ✨</p>
+    </div>
+
+    <div id="surprise" class="surprise hidden">
+        <div class="surprise-card">
+            <button id="closeSurprise" class="close">×</button>
+            <div class="gift-icon">🎁</div>
+            <h2>A Christmas Surprise!</h2>
+            <p id="surpriseMessage">
+                May your Christmas be filled with joy and happiness!
+            </p>
+            <button id="surpriseOk">Thank you ❤️</button>
+        </div>
+    </div>
+
+    <div class="hint">Drag to rotate · Scroll to zoom · Click a present</div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
